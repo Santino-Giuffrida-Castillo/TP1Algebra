@@ -348,7 +348,7 @@ void moveQuadrilateral(Quadrilateral& quadrilateral, Vector2 movement)
 
 int main()
 {
-    InitWindow(1000, 700, "Quadrilaterals");
+    InitWindow(1000, 700, "TP1");
     SetTargetFPS(60);
 
     vector<Vector2> clickedPoints;              
