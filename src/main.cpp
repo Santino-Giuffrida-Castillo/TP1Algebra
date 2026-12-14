@@ -5,6 +5,7 @@
 using namespace std;
 
 //esto para que haya una tolerancia de distancia entre las lineas en el chequeo de si se tocan
+//epsilon, decir el tipo
 const float TOUCH_TOLERANCE = 5.0f;
 
 struct Segment
